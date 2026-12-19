@@ -1,4 +1,4 @@
-# AI Engineering Trials — Episode 02: the wrecking ball
+# Physics Judges AI — Episode 02: the wrecking ball
 
 Seven AI models got the same brief, word for word: build a barrier out of pine sticks that keeps a wrecking ball off a parked car. A Blender rigid-body simulation then swung the ball at every barrier, harder and harder, until it got through. Each model got a damage report and one chance to rebuild.
 

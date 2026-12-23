@@ -19,7 +19,7 @@ Round 2 is the final result. The score is the number of levels survived before t
 | — | Gemini 4 Neon | | | | disqualified |
 
 - **DeepSeek** was disqualified in Round 2. Its first rebuild was over budget (22.28 m) and had crossing sticks. Its fix attempt fixed both, but named the barrier "X-Braced Crash Fence (Central Tie)": 34 characters, and the limit in the prompt is 30. See [`engine/runs/round2/deepseek/`](engine/runs/round2/deepseek/).
-- **Gemini** returned no design in Round 1. Both attempts ended at its provider's 65,536-token ceiling, spent on thinking (`finish_reason: length`). See [`engine/runs/round1/gemini/`](engine/runs/round1/gemini/).
+- **Gemini** was disqualified in Round 1: neither attempt produced a finished design. Both ran into its provider's 65,536-token ceiling (`finish_reason: length`). Attempt 1 contains no design at all; attempt 2 was cut off in the middle of writing one. See [`engine/runs/round1/gemini/`](engine/runs/round1/gemini/).
 
 Full numbers: [`engine/results/round1.json`](engine/results/round1.json), [`engine/results/round2.json`](engine/results/round2.json).
 
